@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find . -type f -name *.java -o -name pom.xml -o -name build.gradle)",
+      "Bash(mysql --version)",
+      "Bash(where mysql:*)",
+      "Bash(findstr :3306)",
+      "Bash(./mvnw spring-boot:run)",
+      "Bash(./mvnw clean:*)"
+    ]
+  }
+}
